@@ -1,0 +1,33 @@
+/* Design tokens – warm charcoal "night grill" palette with ember + mustard accents */
+:root {
+  color-scheme: dark;
+  --bg: #120d0b;
+  --bg-2: #1a1210;
+  --bg-3: #231815;
+  --card: rgba(255, 244, 226, 0.06);
+  --card-hi: rgba(255, 244, 226, 0.1);
+  --border: rgba(255, 226, 190, 0.12);
+  --border-hi: rgba(255, 150, 70, 0.55);
+
+  --ember: #ff5a1f;
+  --flame: #ff8a1f;
+  --mustard: #ffc93c;
+  --red: #e11d2e;
+  --green: #7fd24a;
+
+  --text: #fff4e2;
+  --muted: #bfae9f;
+  --faint: #8a7b6f;
+
+  --grad-hot: linear-gradient(135deg, #ffc93c 0%, #ff8a1f 45%, #ff5a1f 100%);
+  --glow: 0 0 0 1px var(--border-hi), 0 18px 50px -12px rgba(255, 90, 31, 0.55);
+
+  --font-display: 'Bricolage Grotesque', 'Arial Black', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius-s: 12px;
+  --radius-m: 20px;
+  --radius-l: 28px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --header-h: 68px;
+}
